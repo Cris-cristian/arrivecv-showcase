@@ -62,7 +62,7 @@ sur le produit.
 ## Captures d'écran
 
 ![Page d'accueil](accueil.png)
-![Résultat de l'analyse](resulta.png)
+![Résultat de l'analyse](resultat.png)
 
 ## Statut
 
